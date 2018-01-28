@@ -1,4 +1,4 @@
-# Bienvenidos a la Wiki de EU-PS-Generation
+## Bienvenidos a la Wiki de EU-PS-Generation
 
 Los recursos que alojaremos en este repositorio permitirán coordinar los esfuerzos para desarrollar un conjunto de elementos de software capaces de 
 
